@@ -1,16 +1,61 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sushila</h1>
 
-<!--
-**shinetech123/shinetech123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Building modern web applications, exploring DevOps, and continuously learning new technologies.
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩 About Me
+
+💻 Interested in **Web Development** & **Open Source**
+
+✨ I enjoy building modern, responsive, and user-friendly web applications while continuously expanding my technical knowledge.
+
+---
+
+## 🌐 Connect with Me
+
+<p align="left">
+<a href="YOUR_LINKEDIN_URL" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" title="LinkedIn" />
+</a>
+</p>
+
+---
+
+## 💻 Tech Stack
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=html" title="HTML5"/>
+
+<img src="https://skillicons.dev/icons?i=css" title="CSS3"/>
+
+<img src="https://skillicons.dev/icons?i=javascript" title="JavaScript"/>
+
+<img src="https://skillicons.dev/icons?i=react" title="React"/>
+
+<img src="https://skillicons.dev/icons?i=nodejs" title="Node.js"/>
+
+<img src="https://skillicons.dev/icons?i=python" title="Python"/>
+
+<img src="https://skillicons.dev/icons?i=flask" title="Flask"/>
+
+<img src="https://skillicons.dev/icons?i=git" title="Git"/>
+
+<img src="https://skillicons.dev/icons?i=github" title="GitHub"/>
+
+<img src="https://skillicons.dev/icons?i=vscode" title="VS Code"/>
+
+<img src="https://skillicons.dev/icons?i=linux" title="Linux"/>
+
+</p>
+
+---
+
+<h3 align="center">🤝 Let's Connect</h3>
+
+<p align="center">
+I'm always open to connecting with developers, collaborating on exciting projects, and sharing ideas. Feel free to connect with me on LinkedIn!
+</p>
