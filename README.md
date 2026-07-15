@@ -17,7 +17,8 @@ Building modern web applications, exploring DevOps, and continuously learning ne
 ## 🌐 Connect with Me
 
 <p align="left">
-<a href="https://www.linkedin.com/" target="_blank">
+<a href="https://www.linkedin.com/in/sushila-vishwakarma-4384b8305?utm_source=share_via&utm_content=profile&utm_medium=member_android
+" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" title="LinkedIn" />
 </a>
 </p>
