@@ -17,7 +17,7 @@ Building modern web applications, exploring DevOps, and continuously learning ne
 ## 🌐 Connect with Me
 
 <p align="left">
-<a href="YOUR_LINKEDIN_URL" target="_blank">
+<a href="https://www.linkedin.com/" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" title="LinkedIn" />
 </a>
 </p>
